@@ -1,0 +1,3695 @@
+{
+  "two_recent_only": {
+    "sequences": 8,
+    "any_mismatch": 0,
+    "mismatch_on_last_read": 0,
+    "old_object_still_resolves_somewhere": 8,
+    "correct_B_route_retained": 8,
+    "obsolete_A_route_on_last_read": 0,
+    "clean_replay_all_checks_pass": 0
+  },
+  "versions_097_and_0110": {
+    "sequences": 8,
+    "any_mismatch": 4,
+    "mismatch_on_last_read": 4,
+    "old_object_still_resolves_somewhere": 8,
+    "correct_B_route_retained": 8,
+    "obsolete_A_route_on_last_read": 4,
+    "clean_replay_all_checks_pass": 4
+  },
+  "overall": {
+    "sequences": 27,
+    "any_mismatch": 9,
+    "mismatch_on_last_read": 9,
+    "old_object_still_resolves_somewhere": 27,
+    "correct_B_route_retained": 27,
+    "obsolete_A_route_on_last_read": 9,
+    "clean_replay_all_checks_pass": 9
+  },
+  "records": [
+    {
+      "versions": [
+        "v0.9.7",
+        "v0.9.7",
+        "v0.9.7",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        }
+      ],
+      "all_checks_pass": false,
+      "separate_replay": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "separate_replay_pass": true
+    },
+    {
+      "versions": [
+        "v0.9.7",
+        "v0.9.7",
+        "v0.10.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.9.7",
+        "v0.9.7",
+        "v0.11.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.9.7",
+        "v0.10.0",
+        "v0.9.7",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        }
+      ],
+      "all_checks_pass": false,
+      "separate_replay": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "separate_replay_pass": true
+    },
+    {
+      "versions": [
+        "v0.9.7",
+        "v0.10.0",
+        "v0.10.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.9.7",
+        "v0.10.0",
+        "v0.11.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.9.7",
+        "v0.11.0",
+        "v0.9.7",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        }
+      ],
+      "all_checks_pass": false,
+      "separate_replay": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "separate_replay_pass": true
+    },
+    {
+      "versions": [
+        "v0.9.7",
+        "v0.11.0",
+        "v0.10.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.9.7",
+        "v0.11.0",
+        "v0.11.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.10.0",
+        "v0.9.7",
+        "v0.9.7",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [],
+              "got": [
+                "A/red/first"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first",
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [
+                "A/red/next"
+              ],
+              "got": [
+                "A/red/first",
+                "A/red/next"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first",
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [
+                "A/red/next"
+              ],
+              "got": [
+                "A/red/first",
+                "A/red/next"
+              ]
+            }
+          }
+        }
+      ],
+      "all_checks_pass": false,
+      "separate_replay": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "separate_replay_pass": true
+    },
+    {
+      "versions": [
+        "v0.10.0",
+        "v0.9.7",
+        "v0.10.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [],
+              "got": [
+                "A/red/first"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.10.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        }
+      ],
+      "all_checks_pass": false,
+      "separate_replay": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "separate_replay_pass": true
+    },
+    {
+      "versions": [
+        "v0.10.0",
+        "v0.9.7",
+        "v0.11.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [],
+              "got": [
+                "A/red/first"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        }
+      ],
+      "all_checks_pass": false,
+      "separate_replay": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "separate_replay_pass": true
+    },
+    {
+      "versions": [
+        "v0.10.0",
+        "v0.10.0",
+        "v0.9.7",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.10.0",
+        "v0.10.0",
+        "v0.10.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.10.0",
+        "v0.10.0",
+        "v0.11.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.10.0",
+        "v0.11.0",
+        "v0.9.7",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.10.0",
+        "v0.11.0",
+        "v0.10.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.10.0",
+        "v0.11.0",
+        "v0.11.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.11.0",
+        "v0.9.7",
+        "v0.9.7",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [],
+              "got": [
+                "A/red/first"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first",
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [
+                "A/red/next"
+              ],
+              "got": [
+                "A/red/first",
+                "A/red/next"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first",
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [
+                "A/red/next"
+              ],
+              "got": [
+                "A/red/first",
+                "A/red/next"
+              ]
+            }
+          }
+        }
+      ],
+      "all_checks_pass": false,
+      "separate_replay": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "separate_replay_pass": true
+    },
+    {
+      "versions": [
+        "v0.11.0",
+        "v0.9.7",
+        "v0.10.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [],
+              "got": [
+                "A/red/first"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.10.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        }
+      ],
+      "all_checks_pass": false,
+      "separate_replay": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "separate_replay_pass": true
+    },
+    {
+      "versions": [
+        "v0.11.0",
+        "v0.9.7",
+        "v0.11.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.9.7",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/first",
+                "B/red/survivor"
+              ]
+            },
+            "common": {
+              "wanted": [],
+              "got": [
+                "A/red/first"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "A/red/next",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {
+            "old": {
+              "wanted": [
+                "B/red/survivor"
+              ],
+              "got": [
+                "A/red/next",
+                "B/red/survivor"
+              ]
+            }
+          }
+        }
+      ],
+      "all_checks_pass": false,
+      "separate_replay": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "separate_replay_pass": true
+    },
+    {
+      "versions": [
+        "v0.11.0",
+        "v0.10.0",
+        "v0.9.7",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.11.0",
+        "v0.10.0",
+        "v0.10.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.11.0",
+        "v0.10.0",
+        "v0.11.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.11.0",
+        "v0.11.0",
+        "v0.9.7",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.9.7",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.11.0",
+        "v0.11.0",
+        "v0.10.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.10.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    },
+    {
+      "versions": [
+        "v0.11.0",
+        "v0.11.0",
+        "v0.11.0",
+        "v0.11.0"
+      ],
+      "observations": [
+        {
+          "routes": {
+            "common": [
+              "A/red/first"
+            ],
+            "new": [],
+            "old": [
+              "A/red/first",
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "publish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [],
+            "new": [],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "withdraw",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "republish",
+          "version": "v0.11.0",
+          "differences": {}
+        },
+        {
+          "routes": {
+            "common": [
+              "A/red/next"
+            ],
+            "new": [
+              "A/red/next"
+            ],
+            "old": [
+              "B/red/survivor"
+            ],
+            "other": [
+              "A/blue/unrelated"
+            ],
+            "second": [
+              "B/red/survivor"
+            ]
+          },
+          "step": "read",
+          "version": "v0.11.0",
+          "differences": {}
+        }
+      ],
+      "all_checks_pass": true
+    }
+  ]
+}

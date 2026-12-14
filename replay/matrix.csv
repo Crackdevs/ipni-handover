@@ -1,0 +1,28 @@
+Publish,Withdraw,Republish,Reopen,Old content still discoverable,Final routes for old content,Verdict,Clean replay
+v0.9.7,v0.9.7,v0.9.7,v0.11.0,Yes,"A/red/next, B/red/survivor",OBSOLETE ROUTE,PASS
+v0.9.7,v0.9.7,v0.10.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.9.7,v0.9.7,v0.11.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.9.7,v0.10.0,v0.9.7,v0.11.0,Yes,"A/red/next, B/red/survivor",OBSOLETE ROUTE,PASS
+v0.9.7,v0.10.0,v0.10.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.9.7,v0.10.0,v0.11.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.9.7,v0.11.0,v0.9.7,v0.11.0,Yes,"A/red/next, B/red/survivor",OBSOLETE ROUTE,PASS
+v0.9.7,v0.11.0,v0.10.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.9.7,v0.11.0,v0.11.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.10.0,v0.9.7,v0.9.7,v0.11.0,Yes,"A/red/first, B/red/survivor",OBSOLETE ROUTE,PASS
+v0.10.0,v0.9.7,v0.10.0,v0.11.0,Yes,"A/red/next, B/red/survivor",OBSOLETE ROUTE,PASS
+v0.10.0,v0.9.7,v0.11.0,v0.11.0,Yes,"A/red/next, B/red/survivor",OBSOLETE ROUTE,PASS
+v0.10.0,v0.10.0,v0.9.7,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.10.0,v0.10.0,v0.10.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.10.0,v0.10.0,v0.11.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.10.0,v0.11.0,v0.9.7,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.10.0,v0.11.0,v0.10.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.10.0,v0.11.0,v0.11.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.11.0,v0.9.7,v0.9.7,v0.11.0,Yes,"A/red/first, B/red/survivor",OBSOLETE ROUTE,PASS
+v0.11.0,v0.9.7,v0.10.0,v0.11.0,Yes,"A/red/next, B/red/survivor",OBSOLETE ROUTE,PASS
+v0.11.0,v0.9.7,v0.11.0,v0.11.0,Yes,"A/red/next, B/red/survivor",OBSOLETE ROUTE,PASS
+v0.11.0,v0.10.0,v0.9.7,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.11.0,v0.10.0,v0.10.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.11.0,v0.10.0,v0.11.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.11.0,v0.11.0,v0.9.7,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.11.0,v0.11.0,v0.10.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed
+v0.11.0,v0.11.0,v0.11.0,v0.11.0,Yes,B/red/survivor,PASS,Not needed

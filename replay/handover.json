@@ -1,0 +1,54 @@
+{
+  "Core": "v0.11.0",
+  "Input": "Synthetic partial-index control. The missing entries were intentionally omitted.",
+  "Results": [
+    {
+      "Step": "partial replacement before retirement",
+      "Expected": 18534,
+      "AnyRoute": 18534,
+      "SourceRoutes": 18534,
+      "ReplacementRoutes": 18166,
+      "MissingReplacement": 368,
+      "FirstMissingOneBased": 18167,
+      "MissingEverywhere": 0,
+      "ExtraRows": 0,
+      "Decision": "HOLD"
+    },
+    {
+      "Step": "partial replacement after simulated retirement",
+      "Expected": 18534,
+      "AnyRoute": 18166,
+      "SourceRoutes": 0,
+      "ReplacementRoutes": 18166,
+      "MissingReplacement": 368,
+      "FirstMissingOneBased": 18167,
+      "MissingEverywhere": 368,
+      "ExtraRows": 0,
+      "Decision": "HOLD"
+    },
+    {
+      "Step": "complete replacement before retirement",
+      "Expected": 18534,
+      "AnyRoute": 18534,
+      "SourceRoutes": 18534,
+      "ReplacementRoutes": 18534,
+      "MissingReplacement": 0,
+      "FirstMissingOneBased": 0,
+      "MissingEverywhere": 0,
+      "ExtraRows": 0,
+      "Decision": "ROUTES_READY"
+    },
+    {
+      "Step": "complete replacement after simulated retirement",
+      "Expected": 18534,
+      "AnyRoute": 18534,
+      "SourceRoutes": 0,
+      "ReplacementRoutes": 18534,
+      "MissingReplacement": 0,
+      "FirstMissingOneBased": 0,
+      "MissingEverywhere": 0,
+      "ExtraRows": 0,
+      "Decision": "WITHDRAWAL_CONFIRMED"
+    }
+  ]
+}

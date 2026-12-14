@@ -1,0 +1,12 @@
+checkpoint,any_route,source_routes,replacement_routes,verified_reads,decision,reason
+01-partial,9,9,7,9,HOLD,missing B routes
+02-delayed,9,9,7,9,HOLD,missing B routes
+03-bad-bytes,9,9,9,8,HOLD,incorrect B bytes
+04-ready,9,9,9,9,READY,
+05-withheld,9,9,9,9,HOLD,A still present
+06-withdrawn,9,0,9,9,WITHDRAWAL_CONFIRMED,
+07-withdrawn,9,0,9,9,WITHDRAWAL_CONFIRMED,
+08-restart,9,0,9,9,WITHDRAWAL_CONFIRMED,
+09-reannounced,9,9,9,9,HOLD,A still present
+10-final,9,0,9,9,WITHDRAWAL_CONFIRMED,
+11-final,9,0,9,9,WITHDRAWAL_CONFIRMED,

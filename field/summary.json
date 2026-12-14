@@ -1,0 +1,17 @@
+{
+  "SourceSHA256": "e12cd88f86f1df2e0489e356b66b0af8777e1b7806804ed76a0960378da44f5a",
+  "NonUTF8Contexts": 18,
+  "MetadataMatches": 18,
+  "ExactAddressSets": 17,
+  "AddressSetDifferences": 1,
+  "MaxProviders": 5,
+  "Selected": 32,
+  "WithRecords": 20,
+  "VerifiedAds": 215,
+  "RemovalAds": 27,
+  "PublishersWithRemoval": 5,
+  "RemovalWithEarlierAdd": 0,
+  "MatchedLookups": 18,
+  "LookupSamples": 18,
+  "MultiProviderLookups": 4
+}
